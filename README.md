@@ -1,18 +1,22 @@
 # عيادة د. محمد عادل مخلوف
 
-موقع تعريفي للعيادة (باطنة وجهاز هضمي وأطفال، صهرجت الصغرى، أجا، الدقهلية). HTML و CSS و JavaScript عادي، من غير أي أدوات بناء.
+موقع عيادة باطنة وجهاز هضمي وأطفال في صهرجت الصغرى، أجا، الدقهلية. تصميم عربي RTL متجاوب مع الجوال، حجز بالتليفون وواتساب، وخدمات ومواعيد وعنوان العيادة.
 
-## التشغيل
-افتح `index.html` في المتصفح. الخطوط من Google Fonts فتحتاج إنترنت.
+**إعداد: عبدالعليم جمال**
 
-## التعديل
-- الخدمات والشهادات في مصفوفتين `SERVICES` و `CERTS` أول السكريبت.
-- رقم الواتساب في `WA_NUMBER`.
-- الصور في `images/`. صور الشهادات في `images/certs/`.
-- الألوان في `:root` أول ملف الـ CSS (أخضر الشعار الغامق، أحمر القلب للحجز، وخلفيات عاجية).
+🌐 الموقع الحي: https://abdelaleem26.github.io/Drmohamedadelclinic/
 
----
+## صور من الموقع
 
-# Dr. Mohamed Adel Makhlouf Clinic
+![الصفحة الرئيسية](screenshots/1.png)
+![عن الدكتور](screenshots/2.png)
+![الخدمات](screenshots/3.png)
+![من جوه العيادة](screenshots/4.png)
+![الحجز والتواصل](screenshots/5.png)
+![نسخة الجوال](screenshots/6-mobile.png)
 
-Single-page Arabic (RTL) site for an internal medicine, gastroenterology and pediatrics clinic in Aga, Dakahlia. Plain HTML, CSS and JavaScript, no build step. Open `index.html`; fonts load from Google Fonts. Services and certificates are data arrays at the top of the script, and the WhatsApp number is `WA_NUMBER`.
+## المميزات
+- تصميم عربي RTL متجاوب مع كل الشاشات
+- حجز مباشر بالتليفون وواتساب
+- أقسام: عن الدكتور، الخدمات، صور العيادة، الحجز والتواصل
+- خريطة وصفحة فيسبوك وزر واتساب ثابت على الجوال

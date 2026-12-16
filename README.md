@@ -4,7 +4,7 @@
 
 **إعداد: عبدالعليم جمال**
 
-🌐 الموقع الحي: https://abdelaleem26.github.io/Drmohamedadelclinic/
+🌐 الموقع الحي: https://abdelaleem26.github.io/dr-mohamed-adel-clinic/
 
 ## صور من الموقع
 
